@@ -1,0 +1,161 @@
+body{
+background-color: #de8900;
+
+}
+
+h1{
+color: white;
+background-color: #03940f;
+font-family: 'Times New Roman', Times, serif;
+font-size:50px;
+font-weight: bolder;
+/*border: solid, 3px, blue;*/
+display: flex;
+width: 245px;
+}
+
+nav{
+display: flex;
+justify-content: center, space-between;
+align-items: flex-start;
+flex-direction: row;
+flex-wrap: wrap;
+border: solid, 3px, #0000de;
+background-color: aliceblue;
+margin-right: 15cm;
+margin-bottom: 0.5cm;
+width:200px;
+}
+
+#Logo{
+width:4cm;
+height:3cm;
+
+/*display:flex;
+justify-self: right;
+flex-direction: row;
+align-self: flex-end;*/
+}
+
+#Logodiv{
+display: flex;
+
+flex-shrink: 5;
+flex-grow: 5;
+justify-self: flex-end;
+flex-direction: row;
+align-items: flex-start;
+flex-wrap: wrap;
+width: 350px;
+height: 200px;
+
+border: solid, 3px, blue;
+}
+
+
+
+img{
+border: solid, grey, 1.5px;
+width: 200px;
+height: 150px;
+margin: 0.5cm;
+}
+
+#spearhead{
+width: 150px;
+
+}
+
+h3{
+color: black;
+font-family: 'Times New Roman', Times, serif;
+font-size:x-large;
+font-weight: bold;
+display: flex;
+border: solid, 2px, #de8900;
+justify-self: left;
+margin-right: 21cm;
+margin-left: 0.5cm;
+
+}
+
+h2{
+color: black;
+font-family: 'Times New Roman', Times, serif;
+font-size:larger;
+font-weight: bold;
+display: flex;
+border: solid, 2px, #de8900;
+}
+
+main{
+color: black;
+font-family: 'Times New Roman', Times, serif;
+
+/*margin-top: 1cm;*/
+margin-right: 0.5cm;
+margin-left: 0.5cm;
+margin-bottom: 0.5cm;
+
+width: 919px;
+
+column-gap: 1cm;
+
+display: flex;
+flex-wrap: wrap;
+border: solid, 3px, #dade00;
+background-color: white;
+}
+
+.container{
+display: flex;
+flex-direction: row;
+/*justify-content: space-between;*/
+align-items: flex-start;
+flex-wrap: wrap;
+/*border: solid, 3px, red;*/
+
+}
+
+aside{
+margin-right: 0.5cm;
+margin-left: 0.5cm;
+margin-top: 0.5cm;
+
+height: 300px;
+width: 200px;
+
+color: black;
+background-color: white;
+font-family: 'Times New Roman', Times, serif;
+
+/*display: flex;
+flex-direction: row;
+align-content: center;
+justify-content: left;*/
+
+border: solid, 3px, #dade00;
+}
+
+p{
+font-weight:bold;
+margin-left: 0.5cm;
+}
+
+footer{
+flex-direction: row;
+display: flex;
+
+/*margin-top: 0.5cm;
+margin-left: 9cm;
+margin-right: 9cm;*/
+
+justify-content: center;
+
+color: white;
+
+background-color: grey;
+border: solid, grey, 4px;
+
+}
+
